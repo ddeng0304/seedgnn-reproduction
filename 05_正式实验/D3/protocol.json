@@ -1,0 +1,38 @@
+{
+  "stage": "D3",
+  "designation": "事后稳健性补验，在 E1 主分析结束后设定。固定原有 20 个图对及其两类 20% 错配，不新增独立样本。",
+  "input": "../E1/outputs/graph_00.npz … graph_19.npz",
+  "E1_run_sha256": "925294bb77540c02837348c8cd25aebdb10148d9efc31741a4ccef8ea45f25c0",
+  "E1_protocol_sha256": "cfd1b22f972d6f48fe41f49eb50d8d1bd1df22ebea972f85d857ecf523cd87fa",
+  "conditions": [
+    [
+      "cycle",
+      20
+    ],
+    [
+      "external",
+      20
+    ]
+  ],
+  "methods": [
+    "k6",
+    "k2",
+    "random",
+    "select"
+  ],
+  "r0": "复用 E1 两类条件下的全部原始输出。每组新划分的 k6、k2 都沿用同图同条件的 E1 结果。",
+  "new_repeats": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sampling": "第 r 次新增划分、第 g 个图对的两个随机数编号为各自 base + (r−1)×100 + g。每对图两种错配使用相同折及同一随机保留顺序。",
+  "fold_base": 900000,
+  "random_base": 910000,
+  "inference": "每种新增划分仅使用 E1 的 held_out 和 staged 重算 select、random。各自先锁两层，后四层固定获支持者或等量随机者。固定原图、输入、原权重与全部参数。",
+  "bootstrap_seed": 600000,
+  "bootstrap_draws": 10000,
+  "aggregation": "逐图分别计算筛选方法减 k6、k2、random 的全体准确率差（百分点），两类错配等权。分次及五次图内平均均保留 20 个配对单位。图对级有放回重抽样 10000 次，报告均值的 2.5% 和 97.5% 分位数。每方法报告平均误伤数（原正确 32 对）、纠正数（原错误 8 对）、准确率。",
+  "interpretation": "同一批图的重复分组用于检验划分和随机顺序敏感性。没有独立测试集，也不以重复次数增加统计样本量。"
+}

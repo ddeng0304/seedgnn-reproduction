@@ -1,0 +1,14 @@
+CPU PyTorch 2.15.0 default dtype torch.float32
+ 0%   seeds=  0   checked=10
+ 2%   seeds= 10   checked=10
+ 4%   seeds= 20   checked=10
+ 6%   seeds= 30   checked=10
+ 8%   seeds= 40   checked=10
+10%   seeds= 50   checked=10
+12%   seeds= 60   checked=10
+14%   seeds= 70   checked=10
+16%   seeds= 80   checked=10
+18%   seeds= 90   checked=10
+20%   seeds=100   checked=10
+PASS 110 inputs, 660 layer assignments, 330 2-hop assignments, 220 hit counts.
+Mean degrees 4.006618 4.005018 3.207309

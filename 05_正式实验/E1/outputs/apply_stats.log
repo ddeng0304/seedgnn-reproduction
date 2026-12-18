@@ -1,0 +1,79 @@
+{
+  "primary_select_minus_k6": {
+    "diff_pp": 2.435,
+    "sd_pp": 2.0815669704891984,
+    "ci_low": 1.5749999999999997,
+    "ci_high": 3.3449999999999998,
+    "wins": 17,
+    "ties": 0,
+    "losses": 3
+  },
+  "select_minus_k6_by_noise": {
+    "cycle": {
+      "diff_pp": 1.1199999999999999,
+      "sd_pp": 1.7049772339890796,
+      "ci_low": 0.42000000000000004,
+      "ci_high": 1.8500000000000003,
+      "wins": 15,
+      "ties": 0,
+      "losses": 5
+    },
+    "external": {
+      "diff_pp": 3.75,
+      "sd_pp": 3.2018908887027826,
+      "ci_low": 2.3800000000000003,
+      "ci_high": 5.119999999999999,
+      "wins": 17,
+      "ties": 0,
+      "losses": 3
+    }
+  },
+  "secondary_select_minus_control": {
+    "k2": {
+      "diff_pp": 0.010000000000000064,
+      "sd_pp": 0.2552604449123329,
+      "ci_low": -0.10499999999999994,
+      "ci_high": 0.11500000000000003,
+      "wins": 9,
+      "ties": 7,
+      "losses": 4
+    },
+    "random": {
+      "diff_pp": 1.08,
+      "sd_pp": 1.7890309049726805,
+      "ci_low": 0.375,
+      "ci_high": 1.89,
+      "wins": 13,
+      "ties": 1,
+      "losses": 6
+    },
+    "k0": {
+      "diff_pp": 37.245,
+      "sd_pp": 8.518924753005418,
+      "ci_low": 33.7,
+      "ci_high": 40.97,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "clean_select_minus_k6": {
+    "diff_pp": -0.9099999999999999,
+    "sd_pp": 1.1097178399082022,
+    "ci_low": -1.3699999999999999,
+    "ci_high": -0.43999999999999995,
+    "wins": 5,
+    "ties": 1,
+    "losses": 14
+  },
+  "bootstrap_unit": "one independent graph pair, 20 units",
+  "bootstrap_seed": 600000,
+  "draws": 10000,
+  "cost_mean_ms_among_180_conditions": {
+    "k6": 57.463220569318054,
+    "k0": 56.98781853845705,
+    "k2": 57.678874265790604,
+    "random": 57.561696296842356,
+    "select": 688.9100705638864
+  }
+}

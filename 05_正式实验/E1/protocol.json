@@ -1,0 +1,75 @@
+{
+  "version": "E1-1.0",
+  "approved": "2026-12-18 本人同意三方方案后冻结，先于 E1 结果",
+  "origin": "ICML 2023 SeedGNN, public implementation 721fb7b413a13d53ecbdf113d121fa5ef63f606b, author model only",
+  "graph_ids": [
+    0,
+    19
+  ],
+  "graph_seed_base": 200000,
+  "noise_seed_base": 300000,
+  "fold_seed_base": 400000,
+  "random_keep_seed_base": 500000,
+  "bootstrap_seed": 600000,
+  "bootstrap_draws": 10000,
+  "n": 500,
+  "p": 0.01,
+  "s": 0.8,
+  "theta": 0.08,
+  "initial_count": 40,
+  "fold_count": 10,
+  "layers": 6,
+  "hid": 4,
+  "release_after": 2,
+  "threads": 2,
+  "conditions": [
+    [
+      "clean",
+      0
+    ],
+    [
+      "cycle",
+      10
+    ],
+    [
+      "cycle",
+      20
+    ],
+    [
+      "cycle",
+      30
+    ],
+    [
+      "cycle",
+      40
+    ],
+    [
+      "external",
+      10
+    ],
+    [
+      "external",
+      20
+    ],
+    [
+      "external",
+      30
+    ],
+    [
+      "external",
+      40
+    ]
+  ],
+  "methods": [
+    "k6",
+    "k0",
+    "k2",
+    "random",
+    "select"
+  ],
+  "noise": "Each graph has one shuffled ordering of 40 sources. For m=4,8,12,16, cycle rolls their true targets by +1 in that order. external replaces those same m targets by distinct targets from a fixed random ordering of the 460 other targets. Clean is used once.",
+  "validation": "One random 10-fold split per graph independent of noise; omit 4 pairs, run original k6 on remaining 36. Support if final held-out prediction matches supplied target. Use all original 40 pairs to initialize each method. After 2 layers retain only supported pairs for select, or equally many random pairs for random (one shared random ordering per graph).",
+  "primary": "At 20% input errors, compute full accuracy difference select - k6 in percentage points in each of cycle and external on each graph. Average the two within each graph equally. Report mean over 20 independent graph pairs and 95% paired percentile bootstrap interval (resample graph pairs).",
+  "secondary": "Report per-condition summaries for all methods, clean input costs, support by correctness, unchanged denominator of 460 outside initial sources, retention, correction, separate both noise types. Use NA for zero denominators. Include cost of 10 additional inferences.",
+  "exclusions": "No training or post-hoc choice of layers or graphs. P0 and R1 samples excluded. Failed structural checks stop execution and preserve logs."
+}

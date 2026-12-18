@@ -1,0 +1,15 @@
+{
+  "started": "2026-12-18T19:28:20.116764+11:00",
+  "run_script_sha256": "925294bb77540c02837348c8cd25aebdb10148d9efc31741a4ccef8ea45f25c0",
+  "protocol_sha256": "cfd1b22f972d6f48fe41f49eb50d8d1bd1df22ebea972f85d857ecf523cd87fa",
+  "weights_sha256": "d097da82b92eeac1c72039eda10b6e973b30844e1ed75168117eabaefd891328",
+  "python": "3.13.17",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "torch": "2.15.0",
+    "torch-geometric": "2.8.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "command": ".venv/bin/python -I -B -u 05_正式实验/E1/run_e1.py"
+}

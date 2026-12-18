@@ -1,0 +1,72 @@
+{
+  "stage": "R1",
+  "formal_experiment": true,
+  "target": "ICML 2023 SeedGNN Fig. 6(a) sparse ER",
+  "dataset": {
+    "n": 500,
+    "parent_p": 0.01,
+    "s": 0.8,
+    "theta_pct": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "n_pairs_per_level": 10,
+    "degreesort": false
+  },
+  "rng": {
+    "base": 100000,
+    "stride": 100,
+    "protocol": "base + stride * level_index + repeat_index, both zero-based",
+    "model_init": 0
+  },
+  "seedgnn": {
+    "layers": 6,
+    "hid": 4,
+    "training": false,
+    "checkpoint": "model/SeedGNN-model.pth",
+    "strict": true
+  },
+  "hop2": {
+    "distance": 2,
+    "rounds": 3,
+    "clamp": false
+  },
+  "runtime": {
+    "device": "cpu",
+    "torch_threads": 2,
+    "interop_threads": 1,
+    "deterministic": true,
+    "dtype": "float32"
+  },
+  "measurement": {
+    "main": "accuracy on all 500 nodes",
+    "additional": "accuracy outside original seeds",
+    "std_ddof": 0,
+    "diff_pp": "100 * mean_accuracy - reference_pct"
+  },
+  "author": {
+    "commit": "721fb7b413a13d53ecbdf113d121fa5ef63f606b",
+    "directory": "01_选题依据/SeedGNN_作者材料_721fb7b",
+    "readme_lines": {
+      "theta_pct": 44,
+      "seedgnn": 46,
+      "hop2": 48
+    },
+    "sha256": {
+      "GMAlgorithms.py": "0dea876fb16dfba00d72762d0149a5183a68860897a92d777e35cab9f21abb01",
+      "SeedGNN.py": "2afac61f4f6b167b6ae525d7e95fbffe276d940804810696b8906d85ecd9c2d3",
+      "TestER.py": "74afd21373e073898248479bbfdd1ab6bb46cc70db289799517baf80f1dc4386",
+      "README.md": "de6d07d46b6945943300d96985f438df47e9ce73918bb561034ed3e44c84b1f1",
+      "model/SeedGNN-model.pth": "d097da82b92eeac1c72039eda10b6e973b30844e1ed75168117eabaefd891328"
+    }
+  }
+}

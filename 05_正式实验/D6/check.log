@@ -1,0 +1,13 @@
+SeedGNN readme_pct absolute_pp [0.3, 4.58, 12.76, 25.74, 16.9, 12.36, 7.62, 4.94, 5.02, 4.52, 3.4]
+MAE_pp 8.9218  over10_theta_pct [4, 6, 8, 10]  MAE_without_zero_pp 9.7840
+SeedGNN figure_approx_pct absolute_pp [0.4, 4.6, 12.76, 28.76, 16.9, 13.36, 8.22, 4.94, 5.02, 4.52, 3.4]
+MAE_pp 9.3527  over10_theta_pct [4, 6, 8, 10]  MAE_without_zero_pp 10.2480
+2-hop readme_pct absolute_pp [0.34, 1.06, 7.34, 26.86, 18.46, 17.9, 11.36, 9.06, 7.76, 7.82, 6.34]
+MAE_pp 10.3909  over10_theta_pct [6, 8, 10, 12]  MAE_without_zero_pp 11.3960
+2-hop figure_approx_pct absolute_pp [0.02, 1.02, 7.34, 26.9, 18.46, 18.61, 11.03, 9.06, 7.74, 7.85, 6.33]
+MAE_pp 10.3964  over10_theta_pct [6, 8, 10, 12]  MAE_without_zero_pp 11.4340
+PASS 2400 permutations, seed clamps and 400 final matches against D2.
+base_pct 11.608, 22.601, 30.549, 40.862, 50.225, 59.974
+denser_pct 12.395, 26.138, 38.115, 55.056, 72.748, 87.258
+denser_minus_base_pp 0.787, 3.537, 7.566, 14.194, 22.523, 27.284
+pairs with strictly higher final accuracy after density change 200

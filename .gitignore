@@ -1,0 +1,10 @@
+/01_选题依据/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.pdf
+*.pth
+*.zip
+.env
+.env.*

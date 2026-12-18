@@ -1,0 +1,13 @@
+[项目根目录]/.venv/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "[项目根目录]/05_正式实验/D2/run.py", line 89, in <module>
+    if opts.new:run(opts.new)
+                ~~~^^^^^^^^^^
+  File "[项目根目录]/05_正式实验/D2/run.py", line 19, in run
+    print('protocol',hashfile(here/'plan.json'),'script',hashfile(__file__),'torch',torch.__version__)
+                                                         ~~~~~~~~^^^^^^^^^^
+  File "[项目根目录]/05_正式实验/D2/run.py", line 10, in hashfile
+    def hashfile(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+                                          ^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'read_bytes'

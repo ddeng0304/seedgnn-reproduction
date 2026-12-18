@@ -1,0 +1,18 @@
+{
+  "type": "post-hoc diagnostic only, separate from the prespecified R1 and E1",
+  "target": "6% (largest README gap in R1)",
+  "n": 500,
+  "theta": 0.06,
+  "s": 0.8,
+  "base_p": 0.01,
+  "rng_start": 700000,
+  "binom_seed": 800000,
+  "n_pairs": 200,
+  "batch": 10,
+  "design": [
+    "fixed: original public implementation int(n*theta)",
+    "bernoulli: same graphs, Binomial(n,theta) initial count plus an independent uniform permutation prefix (paper §5)",
+    "marginal: counterfactual parent p=0.01/s instead of .01, so expected single observed graph edge probability=.01; same underlying uniforms, same permutation and same 30 seed nodes"
+  ],
+  "notes": "Choose these variants once on conceptual grounds before D2. Do not fit the unknown author graph distribution. Report all estimates. For base and both variants report 20 separate blocks of 10 plus the 200-pair means; do not replace R1 or claim variants were used by authors."
+}

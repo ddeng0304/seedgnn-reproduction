@@ -1,0 +1,2 @@
+PASS: 20 original pairs, 540 histories, 3240 permutations, 240 E1 copies, prefix and clamp checks.
+PASS: 540 per-condition rows and 180 within-pair means, 36 summaries, 64 paired contrasts and intervals.

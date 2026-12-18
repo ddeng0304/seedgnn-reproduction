@@ -1,0 +1,33 @@
+{
+  "start": "2026-12-18T20:01:22.015544+11:00",
+  "command": ".venv/bin/python -I -B -u 05_正式实验/D3/run_d3.py",
+  "python": "3.13.17",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "run_sha256": "4d8a51ae21f1513fb97017ecc3def496e8d018f652b7b5160a21d9f29bfb3848",
+  "protocol_sha256": "27311e25d4de22ff8c72da1d9bbf4917d329b4aab0f7ca31e61f885f6d4ecdaf",
+  "weights_sha256": "d097da82b92eeac1c72039eda10b6e973b30844e1ed75168117eabaefd891328",
+  "inputs": {
+    "graph_00.npz": "2d882ff39de6caf7f712af541f71053340ee1d23db960193ae0e87d8b78df703",
+    "graph_01.npz": "b866dceeaca07758ab79c466419ad2da1e330f29d7a08eab05ab8be41ebe1155",
+    "graph_02.npz": "6f0315959836e1df9d608579e390f2cf71f7e05bd88dd0273ec08e70e3deadf1",
+    "graph_03.npz": "502eeda01c03ec2c6a019e655924b8c12012ad386d31342aea7de6fd8ca9f1a2",
+    "graph_04.npz": "afdb01cdfa8ad8af05f359de61ba129ca9470f2ccfa020655b080a3843f9ffba",
+    "graph_05.npz": "d4e21e4cdf303ae2e89656248ba41e144e7055b0c617634d0299d1fcbe980a1e",
+    "graph_06.npz": "4bc8bda3ce0389c2ba39ac94e29d788fd739465ca52044b28ed6f6e87bf0ef7f",
+    "graph_07.npz": "0b8d6ea9bf45add0c3b7d2c051a1f9abe9168712f6f152a7d140225615bd14be",
+    "graph_08.npz": "d0b120deb1ca239a1f0c4c05a49f3748a08c2c9f8415df1ddd3e2b858ea41466",
+    "graph_09.npz": "42224aac5dd2adcceb90ccb52e5e7109d456c9bff7aeafde1f1dff817aaf4b7e",
+    "graph_10.npz": "6fa66c3c149e2dadfb0b358926b3d8c55dd9231c550afdca5229c335aafb8c97",
+    "graph_11.npz": "36d44aee4ac89cb1bf96a43e6912fbaba43ac776f0fbc80c386cbf84a2e2799d",
+    "graph_12.npz": "5e84bc864162b0f1bbf653739ee50c95d8f06114e377303e2fd85664083e5b09",
+    "graph_13.npz": "573f17f359d1de747a29f0a979e0cc2af92d51d6988c91482f50809eeb83bf5d",
+    "graph_14.npz": "99af781944305b294940afac8986f254706683d6f9a15d814c0353d2624515f1",
+    "graph_15.npz": "e76ca7454bf4ecb4faa4689b02d3b7bb589facea33e157b52944358dcb7b8f3f",
+    "graph_16.npz": "1e0c93c960012cdf4d61aff5f920122173f372e1bf15b62848f0a06d674e266d",
+    "graph_17.npz": "da9bab633ab3880b1ed6c54910be010ac35ed80e160c1eb5b7cfc9f3609e0553",
+    "graph_18.npz": "c0983aa37d7c6d9832827a20f871e433b3357e8e9f4802b67ca82597caae50dd",
+    "graph_19.npz": "c7dc4985e3e0f876520bd7bee212edee9e8f669228ed99bedc70bef9f2c68f4b"
+  }
+}

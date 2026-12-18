@@ -1,0 +1,14 @@
+Checked code, parameters, author hashes. No model or RNG invoked.
+theta_pct  SeedGNN correct/5000  2-hop correct/5000  paired wins/ties/losses
+        0              30                   27               4/1/5
+        2             526                  173              10/0/0
+        4            1732                  533              10/0/0
+        6            2853                 1552              10/0/0
+        8            3955                 3132              10/0/0
+       10            4212                 3710              10/0/0
+       12            4469                 4222              10/0/0
+       14            4633                 4367              10/0/0
+       16            4629                 4432               9/0/1
+       18            4654                 4444              10/0/0
+       20            4710                 4533              10/0/0
+PASS: 110 input pairs, 660 saved SeedGNN permutations with seed clamps, 330 independently reconstructed 2-hop permutations, 220 result rows, 22 groups.

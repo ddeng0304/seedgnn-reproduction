@@ -1,0 +1,4 @@
+# Keep the archived CSV, scripts and all digest inputs byte-identical on checkout.
+* -text
+*.npz binary
+*.png binary

@@ -1,0 +1,132 @@
+{
+  "stage": "R1",
+  "started": "2026-12-18T19:28:04.296941+11:00",
+  "command": ".venv/bin/python -I -B -u 05_正式实验/R1/run_r1.py",
+  "interpreter": "3.13.17",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0",
+    "torch-geometric": "2.8.1"
+  },
+  "sha256": {
+    "config.json": "00012e471bd284b5ac1a7ceaa1af10edd4a38e54c361d77bb1326cb340a15a9e",
+    "protocol.md": "5e91f9c533a80543d660bbb765aec546827a7fd9b5c87c77d4bb819d415969a9",
+    "run_r1.py": "a403aaa7ea29174309f7e5ff4101abc96b0f630565aa86b80b1495917eaa0b58"
+  },
+  "status": "running"
+}
+SHA-256 verified for all five author files. CPU, published checkpoint, strict=True.
+R1 only. No retraining. No corrupted seeds. Same input per method.
+R1_00_00 rng=100000 seedgnn=7/500 hop2=1/500
+R1_00_01 rng=100001 seedgnn=2/500 hop2=3/500
+R1_00_02 rng=100002 seedgnn=4/500 hop2=3/500
+R1_00_03 rng=100003 seedgnn=2/500 hop2=3/500
+R1_00_04 rng=100004 seedgnn=1/500 hop2=2/500
+R1_00_05 rng=100005 seedgnn=5/500 hop2=4/500
+R1_00_06 rng=100006 seedgnn=3/500 hop2=4/500
+R1_00_07 rng=100007 seedgnn=2/500 hop2=1/500
+R1_00_08 rng=100008 seedgnn=2/500 hop2=4/500
+R1_00_09 rng=100009 seedgnn=2/500 hop2=2/500
+R1_02_00 rng=100100 seedgnn=42/500 hop2=7/500
+R1_02_01 rng=100101 seedgnn=56/500 hop2=14/500
+R1_02_02 rng=100102 seedgnn=62/500 hop2=28/500
+R1_02_03 rng=100103 seedgnn=55/500 hop2=27/500
+R1_02_04 rng=100104 seedgnn=50/500 hop2=11/500
+R1_02_05 rng=100105 seedgnn=74/500 hop2=19/500
+R1_02_06 rng=100106 seedgnn=48/500 hop2=20/500
+R1_02_07 rng=100107 seedgnn=38/500 hop2=14/500
+R1_02_08 rng=100108 seedgnn=55/500 hop2=17/500
+R1_02_09 rng=100109 seedgnn=46/500 hop2=16/500
+R1_04_00 rng=100200 seedgnn=81/500 hop2=25/500
+R1_04_01 rng=100201 seedgnn=232/500 hop2=91/500
+R1_04_02 rng=100202 seedgnn=226/500 hop2=50/500
+R1_04_03 rng=100203 seedgnn=155/500 hop2=37/500
+R1_04_04 rng=100204 seedgnn=115/500 hop2=63/500
+R1_04_05 rng=100205 seedgnn=295/500 hop2=62/500
+R1_04_06 rng=100206 seedgnn=148/500 hop2=35/500
+R1_04_07 rng=100207 seedgnn=128/500 hop2=33/500
+R1_04_08 rng=100208 seedgnn=125/500 hop2=31/500
+R1_04_09 rng=100209 seedgnn=227/500 hop2=106/500
+R1_06_00 rng=100300 seedgnn=192/500 hop2=93/500
+R1_06_01 rng=100301 seedgnn=304/500 hop2=173/500
+R1_06_02 rng=100302 seedgnn=347/500 hop2=196/500
+R1_06_03 rng=100303 seedgnn=204/500 hop2=132/500
+R1_06_04 rng=100304 seedgnn=321/500 hop2=185/500
+R1_06_05 rng=100305 seedgnn=347/500 hop2=194/500
+R1_06_06 rng=100306 seedgnn=361/500 hop2=248/500
+R1_06_07 rng=100307 seedgnn=257/500 hop2=94/500
+R1_06_08 rng=100308 seedgnn=262/500 hop2=123/500
+R1_06_09 rng=100309 seedgnn=258/500 hop2=114/500
+R1_08_00 rng=100400 seedgnn=345/500 hop2=271/500
+R1_08_01 rng=100401 seedgnn=435/500 hop2=330/500
+R1_08_02 rng=100402 seedgnn=397/500 hop2=343/500
+R1_08_03 rng=100403 seedgnn=365/500 hop2=311/500
+R1_08_04 rng=100404 seedgnn=440/500 hop2=307/500
+R1_08_05 rng=100405 seedgnn=442/500 hop2=392/500
+R1_08_06 rng=100406 seedgnn=359/500 hop2=291/500
+R1_08_07 rng=100407 seedgnn=322/500 hop2=191/500
+R1_08_08 rng=100408 seedgnn=429/500 hop2=379/500
+R1_08_09 rng=100409 seedgnn=421/500 hop2=317/500
+R1_10_00 rng=100500 seedgnn=396/500 hop2=331/500
+R1_10_01 rng=100501 seedgnn=402/500 hop2=337/500
+R1_10_02 rng=100502 seedgnn=448/500 hop2=431/500
+R1_10_03 rng=100503 seedgnn=440/500 hop2=404/500
+R1_10_04 rng=100504 seedgnn=418/500 hop2=360/500
+R1_10_05 rng=100505 seedgnn=391/500 hop2=281/500
+R1_10_06 rng=100506 seedgnn=441/500 hop2=372/500
+R1_10_07 rng=100507 seedgnn=446/500 hop2=425/500
+R1_10_08 rng=100508 seedgnn=406/500 hop2=357/500
+R1_10_09 rng=100509 seedgnn=424/500 hop2=412/500
+R1_12_00 rng=100600 seedgnn=453/500 hop2=423/500
+R1_12_01 rng=100601 seedgnn=419/500 hop2=374/500
+R1_12_02 rng=100602 seedgnn=446/500 hop2=437/500
+R1_12_03 rng=100603 seedgnn=463/500 hop2=452/500
+R1_12_04 rng=100604 seedgnn=420/500 hop2=386/500
+R1_12_05 rng=100605 seedgnn=450/500 hop2=428/500
+R1_12_06 rng=100606 seedgnn=472/500 hop2=456/500
+R1_12_07 rng=100607 seedgnn=456/500 hop2=429/500
+R1_12_08 rng=100608 seedgnn=455/500 hop2=439/500
+R1_12_09 rng=100609 seedgnn=435/500 hop2=398/500
+R1_14_00 rng=100700 seedgnn=462/500 hop2=436/500
+R1_14_01 rng=100701 seedgnn=473/500 hop2=435/500
+R1_14_02 rng=100702 seedgnn=473/500 hop2=439/500
+R1_14_03 rng=100703 seedgnn=462/500 hop2=426/500
+R1_14_04 rng=100704 seedgnn=461/500 hop2=450/500
+R1_14_05 rng=100705 seedgnn=479/500 hop2=463/500
+R1_14_06 rng=100706 seedgnn=448/500 hop2=414/500
+R1_14_07 rng=100707 seedgnn=465/500 hop2=446/500
+R1_14_08 rng=100708 seedgnn=460/500 hop2=417/500
+R1_14_09 rng=100709 seedgnn=450/500 hop2=441/500
+R1_16_00 rng=100800 seedgnn=463/500 hop2=441/500
+R1_16_01 rng=100801 seedgnn=468/500 hop2=443/500
+R1_16_02 rng=100802 seedgnn=452/500 hop2=440/500
+R1_16_03 rng=100803 seedgnn=461/500 hop2=438/500
+R1_16_04 rng=100804 seedgnn=472/500 hop2=474/500
+R1_16_05 rng=100805 seedgnn=466/500 hop2=429/500
+R1_16_06 rng=100806 seedgnn=461/500 hop2=426/500
+R1_16_07 rng=100807 seedgnn=433/500 hop2=414/500
+R1_16_08 rng=100808 seedgnn=475/500 hop2=469/500
+R1_16_09 rng=100809 seedgnn=478/500 hop2=458/500
+R1_18_00 rng=100900 seedgnn=457/500 hop2=442/500
+R1_18_01 rng=100901 seedgnn=462/500 hop2=439/500
+R1_18_02 rng=100902 seedgnn=459/500 hop2=443/500
+R1_18_03 rng=100903 seedgnn=474/500 hop2=449/500
+R1_18_04 rng=100904 seedgnn=465/500 hop2=449/500
+R1_18_05 rng=100905 seedgnn=464/500 hop2=437/500
+R1_18_06 rng=100906 seedgnn=470/500 hop2=454/500
+R1_18_07 rng=100907 seedgnn=474/500 hop2=451/500
+R1_18_08 rng=100908 seedgnn=465/500 hop2=443/500
+R1_18_09 rng=100909 seedgnn=464/500 hop2=437/500
+R1_20_00 rng=101000 seedgnn=466/500 hop2=444/500
+R1_20_01 rng=101001 seedgnn=457/500 hop2=439/500
+R1_20_02 rng=101002 seedgnn=480/500 hop2=455/500
+R1_20_03 rng=101003 seedgnn=471/500 hop2=455/500
+R1_20_04 rng=101004 seedgnn=464/500 hop2=457/500
+R1_20_05 rng=101005 seedgnn=459/500 hop2=444/500
+R1_20_06 rng=101006 seedgnn=485/500 hop2=462/500
+R1_20_07 rng=101007 seedgnn=481/500 hop2=465/500
+R1_20_08 rng=101008 seedgnn=474/500 hop2=470/500
+R1_20_09 rng=101009 seedgnn=473/500 hop2=442/500
+Completed 220 method records on 110 pairs in 12.79 s

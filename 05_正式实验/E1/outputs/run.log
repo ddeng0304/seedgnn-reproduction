@@ -1,0 +1,38 @@
+[项目根目录]/.venv/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "started": "2026-12-18T19:28:20.116764+11:00",
+  "run_script_sha256": "925294bb77540c02837348c8cd25aebdb10148d9efc31741a4ccef8ea45f25c0",
+  "protocol_sha256": "cfd1b22f972d6f48fe41f49eb50d8d1bd1df22ebea972f85d857ecf523cd87fa",
+  "weights_sha256": "d097da82b92eeac1c72039eda10b6e973b30844e1ed75168117eabaefd891328",
+  "python": "3.13.17",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "torch": "2.15.0",
+    "torch-geometric": "2.8.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "command": ".venv/bin/python -I -B -u 05_正式实验/E1/run_e1.py"
+}
+2026-12-18T19:28:28.564007+11:00  graph 00  rows=45  original parity=9/9  8.421s
+2026-12-18T19:28:37.733530+11:00  graph 01  rows=45  original parity=9/9  9.170s
+2026-12-18T19:28:46.573158+11:00  graph 02  rows=45  original parity=9/9  8.840s
+2026-12-18T19:28:55.051714+11:00  graph 03  rows=45  original parity=9/9  8.478s
+2026-12-18T19:29:04.067911+11:00  graph 04  rows=45  original parity=9/9  9.016s
+2026-12-18T19:29:12.451893+11:00  graph 05  rows=45  original parity=9/9  8.384s
+2026-12-18T19:29:21.576308+11:00  graph 06  rows=45  original parity=9/9  9.124s
+2026-12-18T19:29:30.686629+11:00  graph 07  rows=45  original parity=9/9  9.110s
+2026-12-18T19:29:39.140884+11:00  graph 08  rows=45  original parity=9/9  8.454s
+2026-12-18T19:29:47.613943+11:00  graph 09  rows=45  original parity=9/9  8.473s
+2026-12-18T19:29:56.224534+11:00  graph 10  rows=45  original parity=9/9  8.611s
+2026-12-18T19:30:04.667952+11:00  graph 11  rows=45  original parity=9/9  8.443s
+2026-12-18T19:30:13.831991+11:00  graph 12  rows=45  original parity=9/9  9.164s
+2026-12-18T19:30:22.320352+11:00  graph 13  rows=45  original parity=9/9  8.488s
+2026-12-18T19:30:32.147015+11:00  graph 14  rows=45  original parity=9/9  9.827s
+2026-12-18T19:30:40.573262+11:00  graph 15  rows=45  original parity=9/9  8.426s
+2026-12-18T19:30:49.584894+11:00  graph 16  rows=45  original parity=9/9  9.012s
+2026-12-18T19:30:58.466291+11:00  graph 17  rows=45  original parity=9/9  8.881s
+2026-12-18T19:31:07.569820+11:00  graph 18  rows=45  original parity=9/9  9.104s
+2026-12-18T19:31:16.478927+11:00  graph 19  rows=45  original parity=9/9  8.909s
+FINISHED 2026-12-18T19:31:16.479581+11:00

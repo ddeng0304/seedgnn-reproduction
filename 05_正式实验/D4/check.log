@@ -1,0 +1,28 @@
+D4 archived R1 inputs only, torch float32 CPU vs SciPy sparse int64
+torch 2.15.0 SciPy 1.18.1 numpy 2.5.5
+author 721fb7b413a13d53ecbdf113d121fa5ef63f606b
+check_hops.py sha256 cec02ccf337f23c7dca683603f8655c6f24acf0ecba934c8a992ba9170540634
+ 0% hop1 mean 0.36 sd 0.233 reference 0.20 diff +0.16
+ 0% hop3 mean 0.56 sd 0.356 reference 0.30 diff +0.26
+ 2% hop1 mean 2.30 sd 0.422 reference 1.50 diff +0.80
+ 2% hop3 mean 4.26 sd 1.486 reference 2.40 diff +1.86
+ 4% hop1 mean 5.32 sd 1.070 reference 2.89 diff +2.43
+ 4% hop3 mean 17.02 sd 7.914 reference 7.10 diff +9.92
+ 6% hop1 mean 8.02 sd 1.215 reference 4.91 diff +3.11
+ 6% hop3 mean 43.82 sd 12.789 reference 29.70 diff +14.12
+ 8% hop1 mean 12.52 sd 1.964 reference 6.00 diff +6.52
+ 8% hop3 mean 67.10 sd 7.667 reference 64.90 diff +2.20
+10% hop1 mean 17.62 sd 2.473 reference 9.20 diff +8.42
+10% hop3 mean 72.84 sd 8.320 reference 90.80 diff -17.96
+12% hop1 mean 20.78 sd 2.540 reference 12.50 diff +8.28
+12% hop3 mean 81.44 sd 6.079 reference 96.00 diff -14.56
+14% hop1 mean 28.28 sd 2.806 reference 15.30 diff +12.98
+14% hop3 mean 84.60 sd 3.368 reference 97.10 diff -12.50
+16% hop1 mean 36.02 sd 5.162 reference 19.70 diff +16.32
+16% hop3 mean 86.30 sd 3.643 reference 97.20 diff -10.90
+18% hop1 mean 44.02 sd 9.286 reference 23.60 diff +20.42
+18% hop3 mean 85.40 sd 2.006 reference 97.40 diff -12.00
+20% hop1 mean 53.78 sd 5.236 reference 32.30 diff +21.48
+20% hop3 mean 87.82 sd 1.550 reference 97.50 diff -9.68
+PASS 220 graph distance matrices, 880 assignments, 220 accuracy counts, 22 aggregates
+Both paths use SciPy linear_sum_assignment. No independent solver claimed.

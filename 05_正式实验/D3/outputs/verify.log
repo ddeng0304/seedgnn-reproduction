@@ -1,0 +1,2 @@
+PASS: 20 original graph pairs, 100 partition records, 2000 held-out assignments, 800 method rows.
+PASS: 480 graph summaries, 24 method summaries and 18 paired comparisons, including all bootstrap intervals.
